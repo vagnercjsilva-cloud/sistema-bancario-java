@@ -9,7 +9,7 @@ public class Pix implements MeioPagamento {
         this.chavePixDestino = chave;
     }
 
-    // OBRIGATÓRIO: O Pix tem que cumprir a regra do contrato
+    // O Pix tem que cumprir a regra do contrato
     @Override
     public boolean processarPagamento(double valor) {
         System.out.println("⏳ Conectando ao Banco Central...");
@@ -17,7 +17,7 @@ public class Pix implements MeioPagamento {
         return true; // Pagamento aprovado na hora!
     }
 
-    // OBRIGATÓRIO: O Pix tem que cumprir a regra do contrato
+    // O Pix tem que cumprir a regra do contrato
     @Override
     public String emitirRecibo() {
         return "RECIBO PIX - Transação concluída com sucesso.";
