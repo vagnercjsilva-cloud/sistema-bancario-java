@@ -1,23 +1,19 @@
-package PrimeiroProjeto; // Coloque o nome do seu pacote aqui se precisar
+package PrimeiroProjeto; 
 
 public class Conta {
 
-    // 1. ENCAPSULAMENTO (Perfeito, você acertou essa parte!)
+    // ENCAPSULAMENTO
     private String titular;
     private int numeroConta;
     private double saldo;
 
-    // 2. CONSTRUTOR (A Certidão de Nascimento)
-    // - Nome idêntico ao da classe
-    // - Não pede o saldo inicial, pois toda conta nasce zerada
+ 
     public Conta(String titular, int numeroConta) {
         this.titular = titular;
         this.numeroConta = numeroConta;
         this.saldo = 0.0; // Começa zerado
     }
-
-    // 3. GETTERS (Porteiros apenas para leitura)
-    public String getTitular() {
+   public String getTitular() {
         return this.titular;
     }
 
@@ -50,7 +46,7 @@ public class Conta {
             System.out.println("Saque negado: Saldo insuficiente ou valor inválido!");
         }
     }
-    // A MÁGICA: O banco não pede um PIX ou Cartão. Ele pede QUALQUER COISA que assine o contrato "MeioPagamento"
+    // meio de pagamento
     public void pagarBoleto(double valorBoleto, MeioPagamento formaDePagamento) {
         
         if (this.saldo >= valorBoleto) {
