@@ -46,10 +46,10 @@ public class SistemaBancario {
                     System.out.print(">> Digite o valor do boleto: R$ ");
                     double valorBoleto = terminal.nextDouble();
                     
-                    // 1. Criamos a chave PIX (Ele assina o contrato MeioPagamento)
+                    // chave PIX (Ele assina o contrato MeioPagamento)
                     MeioPagamento meuPix = new Pix("vagner.carriel@email.com");
                     
-                    // 2. Mandamos a conta pagar o boleto usando o PIX!
+                    // pagar o boleto usando o PIX!
                     minhaConta.pagarBoleto(valorBoleto, meuPix);
                     
                 } else if (opcao == 0) {
